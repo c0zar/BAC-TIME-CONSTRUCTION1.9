@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Rendez-vous - BAC&TIME CONSTRUCTION</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+    <div class="logo">BAC&TIME CONSTRUCTION</div>
+    
+    <ul class="nav-links">
+    <li><a href="index.html" data-i18n="nav_home">Accueil</a></li>
+    <li><a href="services.html" data-i18n="nav_services">Services</a></li>
+    <li><a href="contact.html" class="btn-rdv" data-i18n="nav_rdv">Prendre RDV</a></li>
+    <li><button id="lang-switch">RU / FR</button></li>
+</ul>
+
+    <div class="burger" id="mobile-menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+    </div>
+</nav>
+
+    <section class="container section">
+        <h1 class="page-title" data-i18n="contact_title">Prise de RDV & Contact</h1>
+        <p class="text-center" data-i18n="contact_sub">Des prix honnêtes et une estimation transparente des coûts.</p>
+        
+        <div class="contact-wrapper">
+           <div class="contact-info">
+    <h3 data-i18n="contact_subtitle">Nos coordonnées</h3>
+   <p data-i18n="contact_text">Vous voulez nous contacter ? Voici nos coordonnées :</p>
+    
+    <div class="contact-item">
+        <strong>Telegram :</strong><br>
+        <a href="https://t.me/BAC_TIME_CONSTRUCTION_33000" target="_blank">@BAC_TIME_CONSTRUCTION_33000</a>
+    </div>
+
+    <div class="contact-item">
+        <strong>Facebook :</strong><br>
+        <a href="https://www.facebook.com/profile.php?id=61557583419278" target="_blank">BAC&TIME Facebook</a>
+    </div>
+
+    <div class="contact-item">
+        <strong>Email :</strong><br>
+        <a href="mailto:baktime.fr@gmail.com">baktime.fr@gmail.com</a>
+    </div>
+
+    <div class="contact-item">
+        <strong>Téléphone :</strong><br>
+        <a href="tel:+33666000380">+33 6 66 00 03 80</a>
+    </div>
+</div>
+           <form class="contact-form" action="https://formspree.io/f/mlgwnlpe" method="POST">
+    <input type="text" name="nom" id="name" placeholder="Nom / Имя" required>
+    
+    <input type="tel" name="telephone" id="phone" placeholder="Téléphone / Телефон" required>
+
+    <input type="email" name="email" id="email" placeholder="Email / Электронная почта" required>
+    
+    <select name="service" id="service-type">
+        <option value="construction" data-i18n="opt_const">Construction / Rénovation </option>
+        <option value="plomberie" data-i18n="opt_plumb">Plomberie / Chauffage</option>
+        <option value="meubles" data-i18n="opt_furn">Montage Meubles</option>
+        <option value="autre" data-i18n="opt_autre">Autre...</option>
+    </select>
+    
+    <textarea name="message" id="message" rows="5" placeholder="Description du projet... / Описаниe проэкта..."></textarea>
+
+    <div class="checkbox-container" style="display: flex; align-items: center; gap: 10px; margin-bottom: 20px; text-align: left;">
+        <input type="checkbox" id="rgpd-consent" name="consent" style="width: 20px; height: 20px; cursor: pointer; margin: 0; flex-shrink: 0;">
+        <label for="rgpd-consent" data-i18n="rgpd_text" style="cursor: pointer; font-size: 0.9rem; margin: 0;">
+            J'accepte que mes données soient utilisées pour être recontacté.
+        </label>
+    </div>
+
+    <button type="submit" id="submit-btn" class="btn-primary" data-i18n="btn_send">Envoyer la demande</button>
+
+    <div id="form-status" style="margin-top: 15px; font-weight: bold; min-height: 20px;"></div>
+</form>
+        </div>
+    </section>
+    
+
+    <footer>
+    <p>&copy; 2024 BAC&TIME CONSTRUCTION. <span data-i18n="footer_rights">Tous droits réservés.</span></p>
+    <p>
+        <a href="mentions-legales.html" style="color: inherit; font-size: 0.8rem;">Mentions Légales</a> | 
+        <a href="confidentialite.html" style="color: inherit; font-size: 0.8rem;">Politique de Confidentialité</a>
+    </p>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
